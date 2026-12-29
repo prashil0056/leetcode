@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/prashil0056/leetcode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/prashil0056/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0704-binary-search](https://github.com/prashil0056/leetcode/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/prashil0056/leetcode/tree/master/0724-find-pivot-index) |
 ## Two Pointers
 |  |
 | ------- |
@@ -27,4 +28,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/prashil0056/leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/prashil0056/leetcode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
