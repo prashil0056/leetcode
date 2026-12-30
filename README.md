@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/prashil0056/leetcode/tree/master/0035-search-insert-position) |
 | [0283-move-zeroes](https://github.com/prashil0056/leetcode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/prashil0056/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0704-binary-search](https://github.com/prashil0056/leetcode/tree/master/0704-binary-search) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/prashil0056/leetcode/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/prashil0056/leetcode/tree/master/0704-binary-search) |
 ## Design
 |  |
